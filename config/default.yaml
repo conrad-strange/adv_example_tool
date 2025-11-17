@@ -1,0 +1,25 @@
+dataset: mnist
+data_dir: data
+output_dir: runs
+
+seed: 42
+device: auto  # auto -> cuda if available else cpu
+batch_size: 64
+num_workers: 0
+
+model: lenet  # defaults: mnist=lenet, cifar10=resnet18, iris=logreg
+
+attack: fgsm
+attack_params:
+  eps: 0.3
+  alpha: 0.03
+  steps: 40
+
+train:
+  epochs: 5
+  lr: 0.001
+  weight_decay: 0.0
+
+train_max_batches: 100
+test_max_batches: 50
+run_name: default
