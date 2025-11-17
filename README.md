@@ -4,7 +4,6 @@
 
 ## 快速啟動（Streamlit）
 
-- 安裝依賴（示例）：`pip install streamlit pillow numpy torch matplotlib torchattacks`
 - 啟動：
   - 默認端口：`python -m streamlit run web/streamlit_app.py`
   - 指定端口：`python -m streamlit run web/streamlit_app.py --server.port 8508`
@@ -25,6 +24,3 @@
 - 若上傳圖片不屬於本工具提供的標準數據集，無需關注預測數字的語義；對於非定向攻擊，只需關注「乾淨預測」與「對抗預測」是否一致（一致→未成功，不一致→成功）；定向攻擊以是否變為指定目標類為準。
 - 熱力圖反映擾動幅度，不會改動原圖；目前以獨立圖呈現。
 
-## 備註
-
-- 本項目以 Streamlit 作為主 UI。此前的 Flask 入口（`web/app.py`）已不再使用並可刪除。
